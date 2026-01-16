@@ -1,6 +1,13 @@
-# bazz
-
 A tiny single-file Go client for Bazel **Remote Execution API v2**.
+
+The Bazel Remote Execution protocol turns out to be a surprisingly nice “universal remote runner” for retro platforms. With a compatible server (see my [excitoon/buildpot](https://github.com/excitoon/buildpot) repository), you can offload execution to old/slow systems — starting with Windows NT 3.1 and likely even older — and still drive the workflow from a modern machine.
+
+This is useful for:
+
+- running command-line tools that are awkward or impossible to run on modern hardware/OSes
+- keeping classic compilers and toolchains alive (some are still genuinely useful and deserve not to be forgotten)
+
+# bazz
 
 It:
 
