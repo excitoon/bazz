@@ -9,6 +9,8 @@ It:
 - runs a command remotely
 - downloads declared output files and writes them into the current directory, preserving paths relative to the most common output directory (output prefix)
 
+![](example.png)
+
 ## Usage
 
 ```bash
